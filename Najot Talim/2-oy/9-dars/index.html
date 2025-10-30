@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="container">
+    <div class="left">
+        <img onclick="myFunc()" width="200" id="bmw" src="images/img.png" alt="BMW">
+        <img onclick="myFunc1()" width="200" id="mers" src="images/img_1.png" alt="MERS">
+    </div>
+    <div class="box">
+        <img width="500" id="bmw2" src="images/img.png" alt="BMW">
+        <img width="500" id="mers2" src="images/img_1.png" alt="MERS">
+        <img width="500" id="dodge2" src="images/img_2.png" alt="DODGE">
+        <img width="500" id="supra2" src="images/img_3.png" alt="SUPRA">
+    </div>
+    <div class="right">
+        <img onclick="myFunc2()" width="200" id="dodge" src="images/img_2.png" alt="DODGE">
+        <img onclick="myFunc3()" width="200" id="supra" src="images/img_3.png" alt="SUPRA">
+    </div>
+</div>
+</body>
+
+<script>
+    function myFunc() {
+        document.getElementById('bmw2').style.display = "block"
+        document.getElementById('bmw').style.opacity = "0.5"
+        document.getElementById('mers2').style.display = "none"
+        document.getElementById('mers').style.opacity = "1"
+    }
+
+    function myFunc1() {
+        document.getElementById('mers2').style.display = "block"
+        document.getElementById('mers').style.opacity = "0.5"
+        document.getElementById('bmw2').style.display = "none"
+        document.getElementById('bmw').style.opacity = "1"
+    }
+
+    function myFunc2() {
+        document.getElementById('dodge2').style.display = "block"
+        document.getElementById('dodge').style.opacity = "0.5"
+
+    }
+
+    function myFunc3() {
+        document.getElementById('supra2').style.display = "block"
+        document.getElementById('supra').style.opacity = "0.5"
+    }
+</script>
+
+</html>

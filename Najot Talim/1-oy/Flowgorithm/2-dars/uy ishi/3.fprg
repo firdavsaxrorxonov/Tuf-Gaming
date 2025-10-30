@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-25 04:03:31 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMzo1NzoxOSAiOzIyODg="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwNDowMzozMSAiOzE7MjM4Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ikkta son kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a &lt;= b">
+                <then>
+                    <output expression="1" newline="True"/>
+                </then>
+                <else>
+                    <output expression="2" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

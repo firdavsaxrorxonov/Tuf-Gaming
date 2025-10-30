@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    padding: 20px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav span {
+    color: #ff0042;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+nav span:hover {
+    font-size: 17px;
+}
+
+nav button {
+    padding: 12px;
+    border-radius: 50px;
+    outline: none;
+    border: 2px solid #ff0042;
+    color: #fff;
+    background: #ff0042;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+nav button:hover {
+    font-weight: bold;
+    background: transparent;
+    color: #ff0042;
+    transform: rotate(360deg);
+}
+
+nav button:active {
+    opacity: 0.3;
+}
+
+.container {
+    padding: 10px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-content h1 {
+    font-weight: bold;
+    font-size: 40px;
+    color: #021743;
+}
+
+.hero-content p {
+    color: #92929a;
+    font-size: 14px;
+}
+
+.hero-content button {
+    padding: 12px 60px;
+    border-radius: 50px;
+    outline: none;
+    border: 2px solid #ff0042;
+    color: #fff;
+    background: #ff0042;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.hero-content button:hover {
+    font-weight: bold;
+    background: transparent;
+    color: #ff0042;
+    transform: translateY(-10px);
+}
+
+.hero-img img {
+    width: 350px;
+}
+
+@media (max-width: 680px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin-bottom: 70px;
+    }
+}
+@media (max-width: 480px) {
+    .container {
+        padding: 1px 1px;
+    }
+    .hero-img img {
+        width: 300px;
+    }
+}

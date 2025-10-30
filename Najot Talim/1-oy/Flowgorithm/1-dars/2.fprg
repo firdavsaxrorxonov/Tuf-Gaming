@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-23 03:18:23 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTIzOyIwMjo1MjowOSAiOzIyNzk="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTIzOyIwMzoxODoyMyAiOzE7MjM4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="asosiyParol, parol, takror" type="Integer" array="False" size=""/>
+            <assign variable="asosiyParol" expression="2222"/>
+            <output expression="&quot;Parolni kiriting&quot;" newline="True"/>
+            <input variable="parol"/>
+            <output expression="&quot;Parolni takrorlang&quot;" newline="True"/>
+            <input variable="takror"/>
+            <if expression="parol == takror">
+                <then>
+                    <if expression="parol == asosiyParol">
+                        <then>
+                            <output expression="&quot;Xush kelibsz&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Parol notogri&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Parollar bir xil emas&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

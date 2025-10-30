@@ -1,0 +1,62 @@
+.header {
+  width: 100%;
+  padding: 42px 127px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-column-gap: 46px;
+     -moz-column-gap: 46px;
+          column-gap: 46px;
+}
+nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-column-gap: 77px;
+     -moz-column-gap: 77px;
+          column-gap: 77px;
+}
+nav ul a {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+  color: rgb(33, 40, 50);
+}
+nav .btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-column-gap: 38px;
+     -moz-column-gap: 38px;
+          column-gap: 38px;
+}
+nav .btn button {
+  padding: 8px 20px;
+  background: transparent;
+  border: 0.9px solid rgb(33, 40, 50);
+  border-radius: 5px;
+}
+nav .btn a {
+  color: rgb(33, 40, 50);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+}

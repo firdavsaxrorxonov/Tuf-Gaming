@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="../image/logo/favicon.ico" type="image/x-icon">
+    <title>Wear Shop</title>
+    <link rel="stylesheet" href="t-shirt.css">
+</head>
+<body>
+<marquee behavior="alternate" direction="right">Get 25% OFF on your first order. Order Now</marquee>
+<!--header-->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <img src="../image/logo/Header.svg" alt="">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="form">
+            <div class="search-container">
+                <img src="../image/logo/Icon%20(1).svg" alt="Search Icon">
+                <input type="text" placeholder="Search products">
+            </div>
+            <div class="icons">
+                <img src="../image/logo/Icon%20(2).svg" alt="">
+                <img src="../image/logo/User.svg" alt="">
+            </div>
+        </div>
+        <div id="mySidenav" class="sidenav">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="form">
+                <div class="search-container">
+                    <img src="../image/logo/Icon%20(1).svg" alt="Search Icon">
+                    <input type="text" placeholder="Search products">
+                </div>
+            </div>
+            <div class="icons">
+                <img src="../image/logo/Icon%20(2).svg" alt="">
+                <img src="../image/logo/User.svg" alt="">
+            </div>
+        </div>
+        <span class="open" style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+    </div>
+</header>
+<!--Hero section-->
+<section class="hero" id="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span>Ecommerce</span>
+            <span style="font-size: 25px">&#8250;</span>
+            <p>Black man t-shirt</p>
+        </div>
+        <div class="hero-product">
+            <div class="left">
+                <div class="product-box">
+                    <img id="product1" src="../image/wear/2/Image%20(5).jpg" alt="product-img">
+                    <img id="product2" src="../image/wear/2/Image%20(4).jpg" alt="product-img">
+                    <img id="product3" src="../image/wear/2/Image%20(3).jpg" alt="product-img">
+                    <img id="product4" src="../image/wear/2/Image.jpg" alt="product-img">
+                    <div class="dots">
+                        <div id="dot1" onclick="myFunc1()" class="dot"></div>
+                        <div id="dot2" onclick="myFunc2()" class="dot"></div>
+                        <div id="dot3" onclick="myFunc3()" class="dot"></div>
+                        <div id="dot4" onclick="myFunc4()" class="dot"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="right-content">
+                    <div class="t-shirt-name">
+                        <h1>Raw Black T-Shirt Lineup</h1>
+                        <img src="../image/logo/Share.svg" alt="">
+                    </div>
+                    <div class="star-price">
+                        <div class="stars">
+                            <span class="star"><img src="../image/logo/Star.svg" alt="">4.2 — 54 Reviews</span>
+                            <p class="stock">IN STOCK</p>
+                        </div>
+                        <p class="price">$75.00</p>
+                    </div>
+                    <div class="product-color">
+                        <span>Available Colors</span>
+                        <div class="dot-colors">
+                            <div onclick="colorFunc1()" id="dot-color1" class="dot-color">
+                                <div class="color1"></div>
+                            </div>
+                            <div onclick="colorFunc2()" id="dot-color2" class="dot-color">
+                                <div class="color2"></div>
+                            </div>
+                            <div onclick="colorFunc3()" id="dot-color3" class="dot-color">
+                                <div class="color3"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-size">
+                        <span>Select Size</span>
+                        <div class="sizes">
+                            <div onclick="sizeFunc1()" id="size1" class="size"><p>S</p></div>
+                            <div onclick="sizeFunc2()" id="size2" class="size"><p>M</p></div>
+                            <div onclick="sizeFunc3()" id="size3" class="size"><p>X</p></div>
+                            <div onclick="sizeFunc4()" id="size4" class="size"><p>XL</p></div>
+                            <div onclick="sizeFunc5()" id="size5" class="size"><p>XXL</p></div>
+                        </div>
+                    </div>
+                    <div class="product-count">
+                        <span>Quantity</span>
+                        <div class="counter">
+                            <button id="decrease" class="btn-minus" onclick="decrease()">-</button>
+                            <p id="number">1</p>
+                            <button class="btn-plus" id="increase" onclick="increase()">+</button>
+                        </div>
+                    </div>
+                    <div class="buy-product">
+                        <div class="buy-btns">
+                            <button>Add to cart</button>
+                            <div class="heart">
+                                <img src="../image/logo/Heart.svg" alt="">
+                            </div>
+                        </div>
+                        <span>— Free shipping on orders $100+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Shop-->
+<section class="shop" id="shop">
+    <div class="container">
+        <div class="shop-content">
+            <h2>You might also like</h2>
+            <span>SIMILAR PRODUCTS</span>
+        </div>
+        <div class="shop-box">
+            <div class="shop-card">
+                <div class="shop-card-img">
+                    <img src="../image/wear/Image.jpg" alt="">
+                </div>
+                <div class="shop-card-content">
+                    <h3>Classic Monochrome Tees</h3>
+                    <div class="shop-card-content-price">
+                        <p>IN STOCK</p>
+                        <span>$35.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="shop-card">
+                <div class="shop-card-img">
+                    <img src="../image/wear/Image(5).jpg" alt="">
+                </div>
+                <div class="shop-card-content">
+                    <h3>Monochromatic Wardrobe</h3>
+                    <div class="shop-card-content-price">
+                        <p>IN STOCK</p>
+                        <span>$27.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="shop-card">
+                <div class="shop-card-img">
+                    <img src="../image/wear/Image(2).jpg" alt="">
+                </div>
+                <div class="shop-card-content">
+                    <h3>Essential Neutrals</h3>
+                    <div class="shop-card-content-price">
+                        <p>IN STOCK</p>
+                        <span>$22.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="shop-card">
+                <div class="shop-card-img">
+                    <img src="../image/wear/Image(3).jpg" alt="">
+                </div>
+                <div class="shop-card-content">
+                    <h3>UTRAANET Black</h3>
+                    <div class="shop-card-content-price">
+                        <p>IN STOCK</p>
+                        <span>$43.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="subscribe">
+        <div class="container">
+            <div class="subscribe-content">
+                <h2>Join Our Newsletter</h2>
+                <p>We love to surprise our subscribers with occasional gifts.</p>
+            </div>
+            <div class="subscribe-form">
+                <input type="text" placeholder="Your email address">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="container">
+            <div class="footer-social">
+                <div class="footer-social-logo">
+                    <img src="../image/logo/Footer.png" alt="">
+                </div>
+                <div class="footer-social-content">
+                    <p>DevCut is a YouTube channel for <br> practical project-based learning.</p>
+                </div>
+                <div class="footer-social-img">
+                    <img src="../image/logo/Social%20Icons.png" alt="">
+                </div>
+            </div>
+            <div class="footer-support">
+                <div class="footer-support-content">
+                    <span>SUPPORT</span>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div> <div class="footer-support">
+            <div class="footer-support-content">
+                <span>COMPANY</span>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+            <div class="footer-support">
+                <div class="footer-support-content">
+                    <span>SHOP</span>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Checkout</a></li>
+                        <li><a href="#">Cart</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-support">
+                <div class="footer-support-content">
+                    <span>ACCEPTED PAYMENTS</span>
+                    <img src="../image/logo/Payments.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <span>© 2023 DevCut. All rights reserved.</span>
+    </div>
+</footer>
+<script src="t-shirt.js"></script>
+</body>
+</html>

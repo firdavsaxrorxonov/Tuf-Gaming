@@ -1,0 +1,100 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: all 0.2s ease-in-out;
+    color: white;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+}
+
+.login {
+    background: #5a40da;
+    padding: 100px;
+    border-radius: 20px;
+}
+
+input {
+    padding: 10px 20px;
+    border: 2px dashed #de4343;
+    outline: none;
+    border-radius: 6px;
+    color: #5a40da;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #b4b4b4;
+    font-size: 12px;
+}
+
+input:focus {
+    border: 2px solid lime;
+}
+
+.email {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.password {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.radio {
+    width: 20px;
+    height: 20px;
+}
+
+.gender {
+    display: flex;
+    align-items: center;
+    column-gap: 30px;
+}
+
+.male, .famale {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.accept {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.chek {
+    width: 20px;
+    height: 20px;
+}
+
+button {
+    margin: 20px auto;
+    text-align: center;
+    display: block;
+    padding: 10px;
+    border: none;
+    background: #6a6aff;
+    cursor: pointer;
+    width: 500px;
+    height: 50px;font-size: 18px;
+    border-radius: 50px;
+}
+
+button:hover {
+    transform: translateY(-5px);
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-25 02:51:38 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjo0NDo0NSAiOzIyODI="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjo0NDo0OCAiOzE7YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjozMDo1NSAiOzIuZnByZzs1MzE2"/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjo1MTozOCAiOzE7MjM5MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son" type="Integer" array="False" size=""/>
+            <output expression="&quot;Son kiriting&quot;" newline="True"/>
+            <input variable="son"/>
+            <if expression="son == 0">
+                <then>
+                    <output expression="&quot;10&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="son &gt; 0">
+                        <then>
+                            <output expression="son + 1" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="son - 2" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

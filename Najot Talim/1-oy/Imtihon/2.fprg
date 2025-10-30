@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-08-10 02:54:29 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjoyMTowMCAiOzIyNjM="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjo1NDoyOSAiOzI7MjM4OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <output expression="&quot;3 ta son kiriting.&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a &lt; b &amp;&amp; a &lt; c">
+                <then>
+                    <output expression="a" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="b &lt; a &amp;&amp; b &lt; c">
+                <then>
+                    <output expression="b" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="c &lt; a &amp;&amp; c &lt; b">
+                <then>
+                    <output expression="c" newline="True"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

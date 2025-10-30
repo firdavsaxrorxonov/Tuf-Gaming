@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-08-10 02:20:58 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjoxMToyNSAiOzIyNjk="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjoyMDo1OCAiOzE7MjM4Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, hisob" type="Integer" array="False" size=""/>
+            <declare name="hisob2" type="Real" array="False" size=""/>
+            <output expression="&quot;Sekund kiriting.&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="hisob" expression="n / 60"/>
+            <assign variable="hisob2" expression="n % 60"/>
+            <output expression="hisob &amp; &quot; minut, &quot; &amp; hisob2 &amp; &quot; skeund.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-25 02:30:54 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjoxNjoxNCAiOzIyNzc="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjozMDo1NCAiOzE7MjM4NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son, res" type="Integer" array="False" size=""/>
+            <output expression="&quot;Son kiritng&quot;" newline="True"/>
+            <input variable="son"/>
+            <if expression="son &lt; 1000">
+                <then>
+                    <output expression="&quot;Son mingdan kichik bolmasin&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="res" expression="son / 1000"/>
+                    <output expression="res &amp; &quot;t&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

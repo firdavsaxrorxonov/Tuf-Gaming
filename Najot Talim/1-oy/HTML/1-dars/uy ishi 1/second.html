@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusanga Ketayotgan Poyezd</title>
+  <link rel="stylesheet" href="second.css">
+  <link rel="shortcut icon" href="https://najottalim.uz/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="content">
+      <h1>Pusanga Ketayotgan Poyezd</h1>
+      <h2>2020</h2>
+      <h3 id="teaching"><mark>Click on the picture to watch the movie.</mark></h3>
+    </div>
+    <div class="preview">
+      <img title="Click" id="preview" onclick="myFunc()" src="poyezd.png" alt="Haker">
+    </div>
+    <iframe id="iframe" src="https://www.youtube.com/embed/K85VTqd5iNc?si=UedSQUMXFyFShGX3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div class="content">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, eos deleniti odit alias voluptas saepe! Corporis sapiente totam necessitatibus numquam fuga voluptatem nihil reiciendis, pariatur dolorem eius molestias hic et saepe aspernatur iusto modi itaque eveniet impedit maxime. Accusamus deserunt veritatis magni minus deleniti ducimus, repudiandae repellat nesciunt debitis optio.</p>
+      <h2>8.5/10</h2>
+    </div>
+  </div>
+
+  <script>
+    function myFunc() {
+        document.getElementById('preview').style.display = "none";
+        document.getElementById('iframe').style.display = "inline";
+        document.getElementById('teaching').style.display = "none";
+    }
+  </script>
+</body>
+
+</html>

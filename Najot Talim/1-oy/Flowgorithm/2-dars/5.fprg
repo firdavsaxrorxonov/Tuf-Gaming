@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-25 03:47:25 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjo1MTo0MCAiOzIyNzU="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMzo0NzoyNSAiOzI7MjM5Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <declare name="res" type="Integer" array="False" size=""/>
+            <assign variable="res" expression="0"/>
+            <output expression="&quot;Birinchi sonni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Ikkinchi sonni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;Uchinchi sonni kiriting&quot;" newline="True"/>
+            <input variable="c"/>
+            <if expression="a&gt;0">
+                <then>
+                    <assign variable="res" expression="res + 1"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="b&gt;0">
+                <then>
+                    <assign variable="res" expression="res +1"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="c&gt;0">
+                <then>
+                    <assign variable="res" expression="res +1"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="res" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

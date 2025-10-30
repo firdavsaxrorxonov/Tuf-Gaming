@@ -1,0 +1,27 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    position: absolute;
+    display: none;
+    background-color: aquamarine;
+    box-shadow: 1px 1px 1px #ccc;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iphone 14 Dinamic Islands</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+<div class="container">
+    <div class="up">
+
+    </div>
+    <div class="down">
+
+    </div>
+    <div class="designe-1">
+
+    </div>
+    <div class="designe-3">
+
+    </div>
+    <div class="iphone-korpus">
+        <div id="box">
+            <div class="camera">
+                <img class="cam" src="Screenshot%202024-09-24%20102450.png" alt="">
+                <img class="men" src="Screenshot%202024-09-24%20104532.png" alt="">
+                <input type="range" id="opacityRange" min="50" max="100" value="100">
+            </div>
+            <img id="bg1" class="bg"
+                 src="https://w0.peakpx.com/wallpaper/46/769/HD-wallpaper-the-iphone-14-and-14-pro-here-gold-13-thumbnail.jpg"
+                 alt="">
+            <img id="bg2" class="bg"
+                 src="https://cdn.lifehacker.ru/wp-content/uploads/2022/09/iPhone-14-Pro-Wallpaper-Purple-YTECHB_1662631880.jpg"
+                 alt="">
+            <img id="bg3" class="bg"
+                 src="https://static.rozetked.me/imager/full/images/uploads/webp/3WPuzddwAIWq.webp"
+                 alt="">
+        </div>
+    </div>
+    <div class="designe-2">
+
+    </div>
+    <div class="designe-4">
+
+    </div>
+
+    <div onclick="lookFunc()" id="toggleButton" class="look">
+
+    </div>
+    <div class="dots">
+        <div id="dot1" onclick="myFunc()" class="dot-1"></div>
+        <div id="dot2" onclick="myFunc1()" class="dot-2"></div>
+        <div id="dot3" onclick="myFunc2()" class="dot-3"></div>
+    </div>
+</div>
+
+<script>
+    function myFunc() {
+        document.getElementById('dot1').style.border = "3px solid #88858C"
+        document.getElementById('dot2').style.border = "none"
+        document.getElementById('dot3').style.border = "none"
+        document.getElementById('bg1').style.display = "block"
+        document.getElementById('bg2').style.display = "none"
+        document.getElementById('bg3').style.display = "none"
+    }
+
+    function myFunc1() {
+        document.getElementById('dot2').style.border = "3px solid #88858C"
+        document.getElementById('dot1').style.border = "none"
+        document.getElementById('dot3').style.border = "none"
+        document.getElementById('bg2').style.display = "block"
+        document.getElementById('bg1').style.display = "none"
+        document.getElementById('bg3').style.display = "none"
+
+    }
+
+    function myFunc2() {
+        document.getElementById('dot3').style.border = "3px solid #88858C"
+        document.getElementById('dot2').style.border = "none"
+        document.getElementById('dot1').style.border = "none"
+        document.getElementById('bg3').style.display = "block"
+        document.getElementById('bg2').style.display = "none"
+        document.getElementById('bg1').style.display = "none"
+
+    }
+
+
+    let box = document.getElementById('box');
+    let butn = document.getElementById('toggleButton')
+
+    butn.addEventListener('click', () => {
+        if (box.className != "box") {
+            box.classList.add("box")
+        } else {
+            box.classList.remove("box")
+        }
+    })
+
+
+</script>
+</body>
+
+</html>

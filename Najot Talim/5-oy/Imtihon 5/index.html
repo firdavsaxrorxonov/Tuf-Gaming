@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>5-oy | Imtihon</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/logo.svg" alt="">
+                </a>
+            </div>
+            <div class="nav">
+                <div class="dropdown">
+                    <button class="dropdown-button">
+                        <span class="dropdown-title">Sans Serif</span>
+                        <img src="images/down-arrow.svg" alt="">
+                    </button>
+                    <div class="dropdown-menu">
+                        <ul>
+                            <li id="sans">Sans Serif</li>
+                            <li id="serif">Serif</li>
+                            <li id="mono">Mono</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="navbar-line"></div>
+                <div class="toggle-container">
+                    <input type="checkbox" id="toggle" class="toggle-input">
+                    <label for="toggle" class="toggle-label"></label>
+                </div>
+                <img src="images/moon.svg" id="dark-light" alt="">
+            </div>
+        </header>
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Serach -->
+            <form class="serach-container">
+                <input type="text" placeholder="Enter a word..." id="search-input">
+                <button class="search-btn">
+                    <img src="images/search.svg" alt="">
+                </button>
+            </form>
+            <span class="error-message"></span>
+            <div id="error-page" class="error-page">
+                <img id="error-img" src="images/emoji.png" alt="">
+                <h2 id="error-heading">No Definitions Found</h2>
+                <p id="error-text">Sorry pal, we couldn't find definitions for the word you were looking for. You cantry
+                    the search again at later time or head to the web instead.</p>
+            </div>
+            <div class="hero-content">
+                <div class="hero-main">
+                    <div class="hero-main-text">
+                        <h1 id="word"></h1>
+                        <span id="phonetic"></span>
+                    </div>
+                    <button id="play"></button>
+                    <audio class="audio" src=""></audio>
+                </div>
+                <div class="hero-noun">
+                    <div class="main-noun">
+                        <h3 class="title-noun"></h3>
+                        <!-- <hr> -->
+                    </div>
+                    <div class="meaning">
+                        <span class="hero-title1" id="meaning"></span>
+                        <ul>
+                            <li id="meaning1"></li>
+                            <li id="meaning2"></li>
+                            <li id="meaning3"></li>
+                        </ul>
+                        <div class="synonims">
+                            <span class="hero-title2" id="synonim"></span>
+                            <p id="synonims"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-verb">
+                    <div class="main-verb">
+                        <h3 class="title-verb"></h3>
+                        <!-- <hr> -->
+                    </div>
+                    <div class="meaning">
+                        <span class="hero-title3" id="meaning"></span>
+                        <ul>
+                            <li id="meaning4"></li>
+                        </ul>
+                        <span id="example"></span>
+                    </div>
+                </div>
+                <!-- <hr class="footer-hr"> -->
+                <div id="sourse">
+                    <span class="sourse-text hero-title4"></span>
+                    <a href="#" class="sourse-link"></a><img src="" alt="" class="hero-title5">
+                </div>
+        </section>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

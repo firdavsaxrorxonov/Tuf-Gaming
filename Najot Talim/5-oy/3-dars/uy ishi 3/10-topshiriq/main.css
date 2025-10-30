@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+body {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100dvh;
+}
+
+.topshiriq-10 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.topshiriq-10 p {
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}

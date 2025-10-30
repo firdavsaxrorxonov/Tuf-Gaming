@@ -1,0 +1,94 @@
+.top {
+  width: 100%;
+  min-height: $height;
+  padding: 117px 133px;
+
+  span {
+    color: #5E6282;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 27px;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    display: block;
+  }
+
+  h2 {
+    font-family: "Volkhov", sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 54px;
+    color: #14183E;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .top-cards {
+    display: flex;
+    margin-top: 60px;
+    column-gap: 60px;
+    position: relative;
+
+    .top-card {
+      position: relative;
+
+      .top-card-img img {
+        position: absolute;
+      }
+
+      .top-card-content {
+        position: relative;
+        top: 330px;
+        background: #fff;
+        width: 315px;
+        height: 130px;
+        left: 80px;
+        border-bottom-right-radius: 24px;
+        border-bottom-left-radius: 24px;
+        padding: 27px 20px 42px 20px;
+
+        .name-price {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-bottom: 19px;
+
+          h3 {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 22px;
+            font-family: "Poppins", sans-serif;
+            color: #5E6282;
+          }
+
+          p {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 22px;
+            font-family: "Poppins", sans-serif;
+            color: #5E6282;
+          }
+        }
+
+        .location {
+          span {
+            display: flex;
+            column-gap: 14px;
+            align-items: center;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 19px;
+          }
+        ;
+        }
+      }
+    }
+
+    .top-decore {
+      position: absolute;
+      right: 50px;
+      z-index: -1;
+      top: 158px;
+    }
+  }
+}

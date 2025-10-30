@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-25 02:42:36 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjozMDo1NSAiOzIyNzg="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI1OyIwMjo0MjozNiAiOzE7MjM4OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son" type="Integer" array="False" size=""/>
+            <output expression="&quot;Son kiriting&quot;" newline="True"/>
+            <input variable="son"/>
+            <if expression="son &gt; 0">
+                <then>
+                    <output expression="son + 1" newline="True"/>
+                </then>
+                <else>
+                    <output expression="son" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

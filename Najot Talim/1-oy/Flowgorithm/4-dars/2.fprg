@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-30 02:58:24 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjozNjowNCAiOzIyNzQ="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjozNjowNiAiOzE7YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjoyNjo0NiAiOzEuZnByZzs1MzA3"/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjo1ODoyNCAiOzE7MjM4OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="money, oylik, oy" type="Integer" array="False" size=""/>
+            <assign variable="money" expression="0"/>
+            <assign variable="oy" expression="0"/>
+            <output expression="&quot;Oyligingiz qanca&quot;" newline="True"/>
+            <input variable="oylik"/>
+            <if expression="oylik == 0">
+                <then>
+                    <output expression="&quot;Pul toping&quot;" newline="True"/>
+                </then>
+                <else>
+                    <while expression="money &lt; 10000">
+                        <assign variable="money" expression="money + oylik"/>
+                        <output expression="&quot;To'plangan summa: &quot; &amp;money" newline="True"/>
+                        <assign variable="oy" expression="oy + 1"/>
+                    </while>
+                    <output expression="oy &amp; &quot; Oy ishlandi&quot;" newline="True"/>
+                    <output expression="&quot;Mashina sotib olish uchun pul to'plandi&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

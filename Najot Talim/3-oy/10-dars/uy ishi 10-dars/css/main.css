@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    transition: all 0.3s ease-in-out;
+}
+
+:root {
+    --primary-color: rgba(116, 198, 157, 1);
+    --heading-color: rgba(0, 0, 0, 1);
+    --text-color: rgba(33, 37, 41, 0.5);
+    --secondary-color: rgba(255, 255, 255, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/*header*/
+
+.header {
+    background: var(--primary-color);
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .container .header-logo {
+    display: flex;
+    align-items: center;
+    column-gap: 18px;
+}
+
+.header .container .header-logo a {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 50px;
+    color: var(--secondary-color);
+}
+
+.header .container .navbar ul {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.header .container .navbar ul li a {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    color: var(--secondary-color);
+}
+
+.header .container .navbar img {
+    display: none;
+}
+
+/*hero*/
+
+.hero {
+    width: 100%;
+    background: var(--primary-color);
+    min-height: 100dvh;
+}
+
+.hero .container {
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero .container .hero-content {
+    margin-top: 39px;
+}
+
+.hero .container .hero-content span {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 5px;
+    color: var(--secondary-color);
+}
+
+.hero .container .hero-content h1 {
+    font-family: 'Crimson Text', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: var(--secondary-color);
+    max-width: 90%;
+    margin-top: 15px;
+}
+
+.hero .container .hero-content p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    color: var(--secondary-color);
+    max-width: 75%;
+    margin-top: 15px;
+}
+
+.hero .container .hero-content button {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    text-align: center;
+    color: var(--heading-color);
+    padding: 10px 45px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1270px) {
+    .container {
+        max-width: 1000px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .hero .container {
+        flex-direction: column-reverse;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header .container .navbar {
+        ul {
+            display: none;
+        }
+    }
+
+    .header .container .header-logo img {
+        width: 45px;
+        height: 31px;
+    }
+
+    .header .container .header-logo span {
+        font-size: 30px;
+        line-height: 37px;
+
+    }
+
+    .header .container .navbar img {
+        display: block;
+    }
+
+    .hero .container .hero-content h1 {
+        font-size: 28px;
+        line-height: 35px;
+    }
+
+    .hero .container .hero-content p {
+        font-size: 15px;
+        line-height: 18px;
+
+    }
+
+    .hero .container .hero-img {
+        margin-bottom: 30px;
+    }
+
+    .hero .container .hero-img img {
+        width: 335px;
+        height: 196px;
+    }
+}
+
+/*sponsor*/
+
+.sponsor {
+    width: 100%;
+    min-height: 100dvh;
+}
+
+.sponsor .container .sponsor-content {
+    padding-top: 60px;
+    text-align: center;
+}
+
+.sponsor .container .sponsor-content span {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 5px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--primary-color);
+}
+
+.sponsor .container .sponsor-content h2 {
+    font-family: 'Crimson Text', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: var(--heading-color);
+    margin-top: 16px;
+}
+
+.sponsor .container .sponsor-content p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    text-align: center;
+    max-width: 40%;
+    margin: 16px auto;
+}
+
+.sponsor .container .sponsor-img {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-content: space-between;
+    margin-top: 55px;
+    flex-wrap: wrap;
+}
+
+.sponsor .container button {
+    margin: 55px auto;
+    display: block;
+    text-align: center;
+    padding: 13px 30px;
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    border-radius: 5px;
+    color: var(--secondary-color);
+    cursor: pointer;
+    border: none;
+    background: var(--heading-color);
+}
+
+@media screen and (max-width: 1270px) {
+    .sponsor .container .sponsor-img {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .sponsor .container .sponsor-content h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .sponsor .container .sponsor-content p {
+        font-size: 20px;
+        line-height: 25px;
+        max-width: 60%;
+    }
+}
+
+/*contact*/
+
+.contact {
+    width: 100%;
+    min-height: 100dvh;
+}
+
+.contact .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+}
+
+.contact .container .contact-content h2 {
+    font-family: 'Crimson Text', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: var(--heading-color);
+}
+
+.contact .container .contact-content p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    color: var(--text-color);
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.contact .container .contact-content button {
+    padding: 13px 30px;
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    border-radius: 5px;
+    color: var(--secondary-color);
+    cursor: pointer;
+    border: none;
+    background: var(--heading-color);
+}
+
+@media screen and (max-width: 1024px) {
+    .contact .container {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contact .container .contact-img img {
+        width: 335px;
+        height: 240px;
+    }
+
+    .contact .container .contact-content h2 {
+        font-size: 28px;
+        line-height: 35px;
+    }
+
+    .contact .container .contact-content p {
+        font-size: 15px;
+        line-height: 18px;
+    }
+
+}
+
+/*service*/
+
+.service {
+    width: 100%;
+    min-height: 100dvh;
+}
+
+.service .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+}
+
+.service .container .service-content h2 {
+    font-family: 'Crimson Text', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: var(--heading-color);
+}
+
+.service .container .service-content p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    color: var(--text-color);
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.service .container .service-content button {
+    padding: 13px 30px;
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    border-radius: 5px;
+    color: var(--secondary-color);
+    cursor: pointer;
+    border: none;
+    background: var(--heading-color);
+}
+
+@media screen and (max-width: 1024px) {
+    .service .container {
+        flex-direction: column-reverse;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .service .container .service-img img {
+        width: 335px;
+        height: 315px;
+    }
+
+    .service .container .service-content h2 {
+        font-size: 28px;
+        line-height: 35px;
+    }
+
+    .service .container .service-content p {
+        font-size: 15px;
+        line-height: 18px;
+    }
+
+}

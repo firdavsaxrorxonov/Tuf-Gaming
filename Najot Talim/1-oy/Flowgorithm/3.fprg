@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-08-11 04:42:29 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTExOyIwNDoyMjowMyAiOzIyNzA="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTExOyIwNDo0MjoyOSAiOzE7MjM4OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, res" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ikkita son kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a &lt; 0">
+                <then>
+                    <output expression="&quot;Kiriilgan sonlar 0 dan kotta, 10 ning 100 chi darajasidan kichik bolishi shart!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="a &gt; 10^100">
+                        <then>
+                            <output expression="&quot;Kiriilgan sonlar 0 dan kotta, 10 ning 100 chi darajasidan kichik bolishi shart!&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="b &lt; 0">
+                                <then>
+                                    <output expression="&quot;Kiriilgan sonlar 0 dan kotta, 10 ning 100 chi darajasidan kichik bolishi shart!&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="b &gt; 10^100">
+                                        <then>
+                                            <output expression="&quot;Kiriilgan sonlar 0 dan kotta, 10 ning 100 chi darajasidan kichik bolishi shart!&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="res" expression="a+b"/>
+                                            <output expression="res" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-28 10:23:52 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDoyMToxNyAiOzIyNzg="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDoyMToxOSAiOzE7YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDowNToyNiAiOzQuZnByZzs1MzE1"/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDoyMzo1MiAiOzE7MjM4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, a, b, kopaytma" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ikkita butun son kiriting, faqat birinchi kiritgan soningiz ikkinchi kiritgan soningizdan kichik bolishi lozim!&quot;" newline="True"/>
+            <assign variable="kopaytma" expression="1"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a &gt; b">
+                <then>
+                    <output expression="&quot;Tepada korsatilgan qoidani esingizdan chiqarmang!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <for variable="i" start="a" end="b" direction="inc" step="1">
+                        <assign variable="kopaytma" expression="kopaytma * i"/>
+                    </for>
+                    <output expression="kopaytma" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

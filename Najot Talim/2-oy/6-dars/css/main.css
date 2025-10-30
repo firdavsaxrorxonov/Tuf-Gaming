@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.company {
+  padding: 10px 160px;
+  /* height: 100dvh; */
+}
+
+.company .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.company .content .left-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.company .content .left-content p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  opacity: 0.9;
+}
+
+.company .content .left-content h2 {
+  font-size: 41px;
+  font-weight: 600;
+  line-height: 58px;
+}
+
+.company .content .right-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  padding-top: 43px;
+}
+
+.company .content .right-content h2 {
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 58px;
+}
+
+.company .content .right-content p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #5D5F6D;
+  max-width: 1100px;
+}
+
+.images {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 10px;
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.images img {
+  width: 400px;
+}
+
+.client {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 98px;
+}
+
+.counts {
+  display: flex;
+  column-gap: 66px;
+}
+
+.count h3 {
+  font-size: 28px;
+  line-height: 54px;
+  font-weight: 600;
+}
+
+.count p {
+  margin-top: 4px;
+}
+
+.link {
+  display: flex;
+  column-gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.service {
+  background: #ECF8F9;
+  height: 100dvh;
+  padding: 142px 160px;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 100px;
+  align-items: center;
+}
+
+.service .content span {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 16px;
+}
+
+.service .content h2 {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 58px;
+  margin-bottom: 24px;
+  max-width: 500px;
+}
+
+.service .content p {
+  font-weight: 400;
+  color: #5D5F6D;
+  font-size: 14px;
+  line-height: 24px;
+  max-width: 1000px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.row .box {
+  padding: 32px 117px 32px 32px;
+  display: flex;
+  background: #fff;
+  column-gap: 16px;
+}
+
+.box-content h4 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.box-content p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5D5F6D;
+}
+
+.last-box img {
+  margin-bottom: 9px;
+}

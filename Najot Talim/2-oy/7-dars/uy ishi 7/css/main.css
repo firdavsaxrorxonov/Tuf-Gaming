@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.container {
+  max-width: 1600px;
+  margin: auto;
+}
+
+.company {
+  padding: 10px 160px;
+  /* height: 100dvh; */
+}
+
+.company .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.company .content .left-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.company .content .left-content span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  opacity: 0.9;
+}
+
+.company .content .left-content h2 {
+  font-size: 41px;
+  font-weight: 600;
+  line-height: 58px;
+}
+
+.company .content .right-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  padding-top: 43px;
+}
+
+.company .content .right-content h2 {
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 58px;
+}
+
+.company .content .right-content p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #5D5F6D;
+  max-width: 1100px;
+}
+
+.images {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 10px;
+  margin-top: 48px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 30px;
+}
+
+
+.images img {
+  width: 400px;
+}
+
+.client {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 98px;
+}
+
+.counts {
+  display: flex;
+  column-gap: 66px;
+}
+
+.count h3 {
+  font-size: 28px;
+  line-height: 54px;
+  font-weight: 600;
+}
+
+.count p {
+  margin-top: 4px;
+}
+
+.link {
+  display: flex;
+  column-gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1200px) {
+  .company .content {
+    flex-direction: column;
+  }
+
+  .company .client {
+    flex-direction: column;
+    row-gap: 20px;
+  }
+
+  .company .client a {
+    text-align: end;
+  }
+}
+
+@media (max-width: 900px) {
+  .company .client .counts {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .company .content {
+    margin: auto;
+    text-align: center;
+  }
+
+  .company .content .left-content h2 {
+    font-size: 31px;
+    font-weight: 600;
+    line-height: 48px;
+  }
+
+  .company {
+    padding: 10px 100px;
+  }
+}
+
+@media (max-width: 500px) {
+  .company .counts {
+    text-align: center;
+  }
+
+  .company .content .left-content h2 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 35px;
+  }
+
+  .company .content .right-content h2 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 35px;
+  }
+}
+
+@media (max-width: 420px) {
+  .company {
+    padding: 10px 50px;
+  }
+
+  .company .images img {
+    width: 300px;
+  }
+}
+
+.service {
+  background: #ECF8F9;
+  width: 100%;
+  /* min-height: 100dvh; */
+  padding: 142px 160px;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 100px;
+  align-items: center;
+}
+
+.service .content span {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 16px;
+}
+
+.service .content h2 {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 58px;
+  margin-bottom: 24px;
+  max-width: 500px;
+}
+
+.service .content p {
+  font-weight: 400;
+  color: #5D5F6D;
+  font-size: 14px;
+  line-height: 24px;
+  max-width: 1000px;
+}
+
+.service .row {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.service .row .box {
+  padding: 32px 117px 32px 32px;
+  display: flex;
+  background: #fff;
+  column-gap: 16px;
+}
+
+.box-content h4 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.box-content p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5D5F6D;
+}
+
+.last-box img {
+  margin-bottom: 9px;
+}
+
+@media (max-width: 1200px) {
+  .service {
+    flex-direction: column;
+    row-gap: 50px;
+  }
+
+  .service .row .box {
+    max-width: 515px;
+  }
+}
+
+@media (max-width: 800px) and (min-width: 601) {
+  .service {
+    padding: 142px 100px;
+  }
+
+  .service .content h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .service {
+    padding: 142px 50px;
+  }
+
+  .service .content {
+    text-align: center;
+    margin: auto;
+  }
+
+  .service .content h2 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 40px;
+  }
+
+  .service .row .last-box .last-row-img {
+    width: 400px;
+  }
+}
+
+@media (max-width: 420px) {
+  .service .row .last-box .last-row-img {
+    width: 350px;
+  }
+}
+
+.work {
+  padding: 96px 160px;
+}
+
+.work .work-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.service .work-content span {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.work .work-content h2 {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 58px;
+  max-width: 50%;
+}
+
+.work .work-content p {
+  font-weight: 400;
+  color: #5D5F6D;
+  font-size: 14px;
+  line-height: 24px;
+  max-width: 47%;
+  margin-bottom: 68px;
+}
+
+.work .row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 48px;
+}
+
+.work .row .box {
+  padding: 15px 10px 20px 60px;
+  border: 1px solid rgba(35, 37, 54, 0.17);
+  max-width: 394px;
+}
+
+.work .row .box .box-content {
+  display: flex;
+  column-gap: 15px;
+}
+
+.work .row .box .box-content img {
+  margin-bottom: 70px;
+}
+
+.work .row .box span {
+  display: block;
+  text-align: end;
+  opacity: 0.2;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+}
+
+.work .row .box h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.work .row .box p {
+  max-width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+@media (max-width: 1060px) {
+  .work .work-content h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .work {
+    padding: 142px 50px;
+  }
+}
+
+@media (max-width: 600px) {
+  .work .work-content {
+    text-align: center;
+    margin: auto;
+  }
+
+  .work .work-content h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: auto;
+    line-height: 40px;
+  }
+
+  .work-content p {
+    margin: auto;
+  }
+}

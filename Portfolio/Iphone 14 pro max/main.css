@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.box {
+    display: none;
+}
+
+body {
+    background: #0b1836;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+}
+
+::selection {
+    background: transparent;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.iphone-korpus {
+    padding: 10px;
+    width: 350px;
+    height: 650px;
+    background: #000;
+    border-radius: 45px;
+    border: 3px solid #88858C;
+    display: flex;
+    justify-content: center;
+    opacity: 1;
+    align-items: center;
+}
+
+.camera {
+    width: 110px;
+    position: absolute;
+    left: 715px;
+    top: 65px;
+    border-radius: 20px;
+    height: 30px;
+    cursor: pointer;
+    z-index: 2;
+    background: #000;
+
+}
+
+.camera:hover {
+    left: 669px;
+    width: 200px;
+    height: 90px;
+}
+
+#bg2, #bg3 {
+    display: none;
+}
+
+
+input {
+    opacity: 0;
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    transition: 0.1s;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.camera:hover input {
+    opacity: 1;
+    transition: 2s;
+
+}
+
+.dots {
+    position: absolute;
+    padding: 10px 80px;
+    left: 200px;
+    top: 350px;
+    display: flex;
+    column-gap: 20px;
+}
+
+.dots div {
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.dot-1 {
+    background: #F3B349;
+    border: 3px solid #88858C;
+}
+
+.dot-2 {
+    background: #7931B3;
+}
+
+.dot-3 {
+    background: #1468D1;
+}
+
+.men {
+    opacity: 0;
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    top: 10px;
+    transition: 0.1s;
+    left: 20px;
+}
+
+.camera:hover .men {
+    opacity: 1;
+    transition: 2s;
+}
+
+.camera:hover .cam {
+    left: 170px;
+}
+
+.cam {
+    position: relative;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    left: 85px;
+    top: 5px;
+}
+
+
+.bg {
+    width: 330px;
+    height: 627px;
+    border-radius: 35px;
+    position: relative;
+}
+
+.up {
+    width: 5px;
+    top: 160px;
+    z-index: 2;
+    left: 588px;
+    height: 60px;
+    background: #827F86;
+    position: absolute;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.down {
+    width: 5px;
+    top: 225px;
+    z-index: 2;
+    left: 588px;
+    height: 60px;
+    background: #827F86;
+    position: absolute;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.look {
+    width: 5px;
+    top: 200px;
+    z-index: 2;
+    left: 943px;
+    height: 70px;
+    background: #827F86;
+    position: absolute;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor: pointer;
+}
+
+.designe-1 {
+    width: 1px;
+    top: 105px;
+    z-index: 2;
+    left: 593px;
+    height: 7px;
+    background: #4F4C50;
+    position: absolute;
+}
+
+.designe-2 {
+    width: 2px;
+    top: 105px;
+    z-index: 2;
+    left: 941px;
+    height: 7px;
+    background: #4F4C50;
+    position: absolute;
+}
+
+.designe-3 {
+    width: 2px;
+    top: 625px;
+    z-index: 2;
+    left: 941px;
+    height: 7px;
+    background: #4F4C50;
+    position: absolute;
+}
+
+.designe-4 {
+    width: 2px;
+    top: 625px;
+    z-index: 2;
+    left: 593px;
+    height: 7px;
+    background: #4F4C50;
+    position: absolute;
+}
+

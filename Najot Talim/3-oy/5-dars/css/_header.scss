@@ -1,0 +1,48 @@
+.header {
+  width: 100%;
+  padding: 42px 127px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  column-gap: 46px;
+
+  ul {
+    display: flex;
+    column-gap: 77px;
+
+    a {
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 19px;
+      color: rgba(33, 40, 50, 1);
+    }
+  }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    column-gap: 38px;
+
+    button {
+      padding: 8px 20px;
+      background: transparent;
+      border: 0.9px solid rgba(33, 40, 50, 1);
+      border-radius: 5px;
+    }
+
+    a {
+      color: rgba(33, 40, 50, 1);
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 19px;
+    }
+  }
+}
+
+
+

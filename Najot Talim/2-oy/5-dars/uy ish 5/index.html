@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2-oy 5-dars</title>
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="../img/Logo (1).svg" alt="" />
+        </div>
+        <nav>
+            <ul>
+                <a href="#">
+                    <li>About</li>
+                </a>
+                <a href="#">
+                    <li>How it work</li>
+                </a>
+                <a href="#">
+                    <li>Pricing</li>
+                </a>
+                <a href="#">
+                    <li>Solution</li>
+                </a>
+                <a href="#">
+                    <li>Features</li>
+                </a>
+            </ul>
+        </nav>
+        <div class="btns">
+            <a href="#">Login</a>
+            <button>Register</button>
+        </div>
+        <div id="mySidenav" class="sidenav">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a
+        >
+        <ul>
+          <a href="#">
+            <li>About</li>
+          </a>
+            <a href="#">
+                <li>How it work</li>
+            </a>
+            <a href="#">
+                <li>Pricing</li>
+            </a>
+            <a href="#">
+                <li>Solution</li>
+            </a>
+            <a href="#">
+                <li>Features</li>
+            </a>
+            </ul>
+            <div class="btns">
+                <a href="#">Login</a>
+                <button>Register</button>
+            </div>
+        </div>
+        <span class="open" style="font-size: 30px; cursor: pointer" onclick="openNav()">&#9776;</span
+      >
+    </header>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Minimize your tabs. Find the trends!</h1>
+        <p>
+          Don’t let your computer memories consumes all of those browser tabs.
+          Findtrend let you gathers all of your favorite website into one place.
+        </p>
+        <button>Get Started 🔥</button>
+      </div>
+      <div class="hero-img">
+        <img src="../img/btn-hero-socmed.png" alt="" />
+      </div>
+    </section>
+    <section class="open-tabs">
+      <div class="content">
+        <h2>Open new tabs is sh*t</h2>
+        <div class="box">
+          <div class="notification">
+            <div class="icon">
+              <img src="img/Group 16.svg" alt="icon" />
+            </div>
+            <div class="text">
+              <span>Findtrend - Elon Musk</span>
+        </div>
+        <div class="close">
+            <span>&times;</span>
+        </div>
+        </div>
+        </div>
+        <p>A solution for your browser tabs and don’t make your device get slower over time. Get ease and faster to discover a trend with just one tab.</p>
+        </div>
+        </section>
+        <script>
+            function openNav() {
+                document.getElementById("mySidenav").style.width = "250px";
+            }
+
+            function closeNav() {
+                document.getElementById("mySidenav").style.width = "0";
+            }
+        </script>
+</body>
+
+</html>

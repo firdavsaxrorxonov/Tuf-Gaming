@@ -1,0 +1,103 @@
+.hero {
+  width: 100%;
+  min-height: $height;
+  padding: 117px 133px;
+  display: flex;
+
+  .hero-content {
+    span {
+      text-transform: uppercase;
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 27px;
+      color: rgba(223, 105, 81, 1);
+    }
+
+    h1 {
+      font-family: "Volkhov", sans-serif;
+      font-weight: 700;
+      font-size: 75px;
+      line-height: 80px;
+      max-width: 50%;
+      margin-top: 21px;
+      color: rgba(24, 30, 75, 1);
+    }
+
+    p {
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 27px;
+      color: rgba(94, 98, 130, 1);
+      margin-top: 27px;
+      max-width: 33%;
+      margin-bottom: 29px;
+    }
+
+    .hero-btns {
+      display: flex;
+      align-items: center;
+      column-gap: 39px;
+
+      button {
+        padding: 17px 24px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 20px;
+        border: none;
+        border-radius: 9px;
+        background: rgba(241, 165, 1, 1);
+        color: #fff;
+        font-family: sans-serif;
+        -webkit-box-shadow: 17px 15px 38px -23px rgba(241, 165, 1, 0.2);
+        -moz-box-shadow: 17px 15px 38px -23px rgba(241, 165, 1, 0.2);
+        box-shadow: 17px 15px 38px -23px rgba(241, 165, 1, 0.2);
+      }
+
+      .play-btn {
+        display: flex;
+        align-items: center;
+        column-gap: 18px;
+      }
+
+      .play {
+        width: 47px;
+        height: 47px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: #DF6951;
+        -webkit-box-shadow: -1px 30px 62px 1px rgba(223, 105, 81, 0.2);
+        -moz-box-shadow: -1px 30px 62px 1px rgba(223, 105, 81, 0.2);
+        box-shadow: -1px 30px 62px 1px rgba(223, 105, 81, 0.2);
+      }
+
+      .btn-span {
+        font-weight: 500;
+        font-size: 15px;
+        line-height: 23px;
+        color: #686D77;
+        font-family: "Poppins", sans-serif;
+      }
+    }
+  }
+
+
+
+    .hero-img img {
+      position: absolute;
+      left: 550px;
+      top: 126px;
+    }
+}
+
+.decor {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+}
+
+

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-08-10 02:07:55 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjowNDoxMiAiOzIyNjc="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA4LTEwOyIwMjowNzo1NSAiOzI7MjM4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, a, b" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ikkita son kiriting. Faqat birinchi kiritngan soningiz, ikkinchi kiritngan soningizdan kichik bo'lishi shart!&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a &lt; b">
+                <then>
+                    <for variable="i" start="a" end="b" direction="inc" step="1">
+                        <output expression="i" newline="True"/>
+                    </for>
+                </then>
+                <else>
+                    <output expression="&quot;Shartga e'tibor bering!!!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

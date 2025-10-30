@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 100%;
+    margin: 100px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox {
+    appearance: none;
+    width: 80px;
+    height: 40px;
+    background: gray;
+    cursor: pointer;
+    border-radius: 20px;
+    position: relative;
+    transition: all 0.5s;
+}
+
+.checkbox::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background: white;
+    border-radius: 50%;
+    left: 2px;
+    top: 2.5px;
+    transition: all 0.5s;
+}
+
+.checkbox:checked{
+    background: #245be0;
+}
+
+.checkbox:checked::before {
+    left: 42.5px;
+}

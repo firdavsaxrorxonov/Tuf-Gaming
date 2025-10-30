@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-28 10:05:21 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDowMzoyMSAiOzIyNzM="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDowMzoyMyAiOzE7YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIwOTo1OTowMCAiOzIuZnByZzs1MzE3"/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIxMDowNToyMSAiOzE7MjM4Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, narx, sum" type="Real" array="False" size=""/>
+            <output expression="&quot;Konfet narxini kiritng&quot;" newline="True"/>
+            <input variable="narx"/>
+            <assign variable="sum" expression="0"/>
+            <output expression="&quot;1.2 kilodan 2 kilogacha bolgan narxi&quot;" newline="True"/>
+            <for variable="i" start="1.2" end="2" direction="inc" step="0.2">
+                <output expression="i" newline="True"/>
+                <assign variable="sum" expression="narx * i"/>
+                <output expression="sum &amp; &quot; so'm&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-30 02:35:52 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjoyNjo0NiAiOzIyNzk="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMjozNTo1MiAiOzI7MjM4NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="money" type="Integer" array="False" size=""/>
+            <assign variable="money" expression="0"/>
+            <while expression="money &lt; 10000">
+                <assign variable="money" expression="money + 200"/>
+                <output expression="&quot;To'plangan summa: &quot; &amp;money" newline="True"/>
+            </while>
+            <output expression="&quot;Mashina sotib olish uchun pul to'plandi&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

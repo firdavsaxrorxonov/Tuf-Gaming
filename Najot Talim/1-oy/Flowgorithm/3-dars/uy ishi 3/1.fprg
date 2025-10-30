@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-28 09:58:39 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIwOTo1Mzo0MiAiOzIyODk="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI4OyIwOTo1ODozOSAiOzE7MjQwOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, narx, sum" type="Integer" array="False" size=""/>
+            <output expression="&quot;Konfet narxini kiritng&quot;" newline="True"/>
+            <input variable="narx"/>
+            <assign variable="sum" expression="0"/>
+            <output expression="&quot;1 kilodan 10 kilogacha bolgan narxi&quot;" newline="True"/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <assign variable="sum" expression="narx * i"/>
+                <output expression="sum &amp; &quot; so'm&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

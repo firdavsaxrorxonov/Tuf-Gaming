@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film izlash</title>
+    <link rel="stylesheet" href="style/main.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Film qidirish</h1>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Film nomini kiriting...">
+            <button id="searchButton">Qidirish</button>
+        </div>
+
+        <div id="errorMessage" class="error hidden"></div>
+
+        <div id="movieDetails" class="movie-details hidden">
+            <img id="moviePoster" src="" alt="Film rasmi">
+            <h2 id="movieTitle"></h2>
+            <p id="movieYear"></p>
+            <p id="movieJanr"></p>
+            <p id="movieTime"></p>
+            <p id="movieAktors"></p>
+            <p id="movieDirektor"></p>
+            <p id="movieSujet"></p>
+            <p id="movieKubok"></p>
+            <p id="movieLanguage"></p>
+            <div id="ratings"></div>
+            <a id="youtubeTrailer" href="#" target="_blank">Treylerni korish</a>
+        </div>
+
+    </div>
+
+    <script>
+        const apiKey = '13120a6c';
+        const searchInput = document.getElementById('searchInput');
+        const searchButton = document.getElementById('searchButton');
+        const movieDetails = document.getElementById('movieDetails');
+        const errorMessage = document.getElementById('errorMessage');
+
+        searchButton.addEventListener('click', () => {
+            const filmName = searchInput.value.trim();
+            if (filmName) {
+                getMovieDetails(filmName);
+            } else {
+                showError("Film nomini kiriting.");
+            }
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const filmName = searchInput.value.trim();
+                if (filmName) {
+                    getMovieDetails(filmName);
+                } else {
+                    showError("Film nomini kiriting.");
+                }
+            }
+        });
+
+
+        async function getMovieDetails(filmName) {
+            try {
+                const response = await fetch(`https://www.omdbapi.com/?t=${filmName}&apikey=${apiKey}`);
+                const data = await response.json();
+                if (data.Response === "True") {
+                    displayMovieDetails(data);
+                } else {
+                    showError("Film topilmadi.");
+                }
+            } catch (error) {
+                showError("Xatolik yuz berdi.");
+            }
+        }
+        function displayMovieDetails(data) {
+            errorMessage.classList.add('hidden');
+            document.getElementById('moviePoster').src = data.Poster && data.Poster !== "N/A" ? data.Poster : 'no-image.jpg';
+            document.getElementById('movieTitle').textContent = `Nomi: ${data.Title} (${data.Year})`;
+            document.getElementById('movieYear').textContent = `Chiqarilgan yil: ${data.Year}`;
+            document.getElementById('movieJanr').textContent = `Janr: ${data.Genre}`;
+            document.getElementById('movieTime').textContent = `Davomiyligi: ${data.Runtime}`;
+            document.getElementById('movieAktors').textContent = `Aktyorlar: ${data.Actors}`;
+            document.getElementById('movieDirektor').textContent = `Rejissyor: ${data.Director}`;
+            document.getElementById('movieSujet').textContent = `Syujet: ${data.Plot}`;
+            document.getElementById('movieKubok').textContent = `Mukofotlar: ${data.Awards}`;
+            document.getElementById('movieLanguage').textContent = `Tillar: ${data.Language}`;
+
+            const ratingsContainer = document.getElementById('ratings');
+            ratingsContainer.innerHTML = '';
+            if (data.Ratings && data.Ratings.length > 0) {
+                data.Ratings.forEach(rating => {
+                    const ratingElement = document.createElement('p');
+                    ratingElement.textContent = `${rating.Source}: ${rating.Value}`;
+                    ratingsContainer.appendChild(ratingElement);
+                });
+            }
+
+            movieDetails.classList.remove('hidden');
+        }
+        function showError(message) {
+            errorMessage.textContent = message;
+            errorMessage.classList.remove('hidden');
+            movieDetails.classList.add('hidden');
+        }
+    </script>
+</body>
+
+</html>

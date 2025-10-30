@@ -1,0 +1,38 @@
+
+* {
+    transition: all 0.5s ease-in-out;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 40px;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+}
+
+#bmw2, #mers2, #dodge2, #supra2 {
+    display: none;
+}
+
+img {
+    border-radius: 40px;
+}

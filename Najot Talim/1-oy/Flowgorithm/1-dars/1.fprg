@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-23 02:49:26 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTIzOyIwMjoyMDoxOCAiOzIyNzQ="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTIzOyIwMjo0OToyNiAiOzE7MjM5Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <output expression="&quot;Perimetrni topish&quot;" newline="True"/>
+            <output expression="&quot;a tomonni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;b tomonni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;Perimteri=&quot; &amp;(a+b)*2 &amp;&quot;ga teng&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

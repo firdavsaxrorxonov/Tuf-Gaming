@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-24 11:04:57 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI0OyIxMTowMjo1OCAiOzIyNzk="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTI0OyIxMTowNDo1NyAiOzE7MjM4OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="m, result" type="Real" array="False" size=""/>
+            <output expression="&quot;Son kiritintg&quot;" newline="True"/>
+            <input variable="m"/>
+            <assign variable="result" expression="m / 1000"/>
+            <output expression="result &amp; &quot; tonna&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

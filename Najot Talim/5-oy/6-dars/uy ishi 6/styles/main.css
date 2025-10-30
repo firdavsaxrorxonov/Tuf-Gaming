@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    list-style: none;
+    transition: all 0.3s ease-in-out;
+}
+
+
+
+body {
+    background: linear-gradient(to bottom, #74ffde, #0049c5);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    background: #fff;
+    padding: 20px 15px;
+    border-radius: 5px;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 30px;
+    text-align: start;
+    margin-bottom: 20px;
+
+}
+
+.fa-trash {
+    color: red;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+form input {
+    padding: 18px 50px 18px 18px;
+    border: 1px solid #dddddd;
+    outline: none;
+    border-radius: 3px;
+}
+
+form input::placeholder {
+    font-family: 'Montserrat', sans-serif;
+}
+
+form button {
+    padding: 18px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background: #8D4CE5;
+    color: white;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    display: block;
+}
+
+ul .list {
+    background: #F3F1F2;
+    padding: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.results {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.results button {
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background: #8D4CE5;
+    color: white;
+}

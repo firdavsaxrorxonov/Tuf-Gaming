@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UZB Bayroq</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="shortcut icon" href="../images/uzb.png" type="image/x-icon">
+</head>
+
+<body>
+  <img onclick="myFunc()" width="50px" src="../images/test.png" alt="">
+  <h2 id="click"><mark>Tepadagi Belgiga Bosing</mark></h2>
+  <h2 id="hover"><mark>Kursorni to'rtburchaklar ustiga olib boring</mark></h2>
+  <div id="cont" class="container">
+    <div class="blue"></div>
+    <div class="red"></div>
+    <div class="white"></div>
+    <div class="red"></div>
+    <div class="green"></div>
+  </div>
+  <div id="cont_2" class="container_2">
+    <div title="Tiriklik mazmuni aks etgan mangu osmon va obi-hayot ramzi." class="blue_2"></div>
+    <div title="Vujudimizda joʻshib oqayotgan hayotiy qudrat irmoqlarini anglatadi." class="red_2"></div>
+    <div title="Muqaddas tinchlik ramzi boʻlib, u kun charogʻonligi va koinot yoritqichlari bilan uygʻunlashib ketadi." class="white_2"></div>
+    <div title="Vujudimizda joʻshib oqayotgan hayotiy qudrat irmoqlarini anglatadi." class="red_2"></div>
+    <div title="Tabiatning yangilanish ramzi. U koʻpgina xalqlarda navqironlik, umid va shodumonlik timsoli hisoblanadi." class="green_2"></div>
+  </div>
+
+
+  <script>
+    function myFunc() {
+      document.getElementById("cont").style.display = "none";
+      document.getElementById("cont_2").style.display = "block";
+      document.getElementById("click").style.display = "none";
+      document.getElementById("hover").style.display = "block";
+
+    }
+  </script>
+</body>
+
+</html>

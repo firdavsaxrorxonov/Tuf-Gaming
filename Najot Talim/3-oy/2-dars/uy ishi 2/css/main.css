@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+}
+
+.square {
+    width: 200px;
+    height: 200px;
+    background: cyan;
+    transition: all 0.4s ease-in-out;
+    animation: spin 2s linear infinite;
+}
+
+.square:hover {
+    background: lime;
+    transform: scale(1.5) rotate(45deg) translateX(100px);
+}
+
+@keyframes spin {
+    0%{margin-bottom: 0}
+    50%{margin-bottom: 500px}
+    100%{margin-bottom: 0}
+}

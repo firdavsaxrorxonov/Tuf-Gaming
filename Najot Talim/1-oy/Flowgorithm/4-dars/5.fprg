@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-30 03:45:17 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzozNDo0MyAiOzIyNzY="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzozNDo0NSAiOzE7YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzoxODoxNCAiOzQuZnByZzs1MzA5"/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzo0NToxNyAiOzE7MjM4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, son" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="son" expression="n"/>
+            <while expression="son &gt; 0">
+                <output expression="son" newline="True"/>
+                <assign variable="son" expression="son - 1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

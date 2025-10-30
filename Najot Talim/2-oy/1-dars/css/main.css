@@ -1,0 +1,17 @@
+p {
+  text-indent: 35px;
+  word-spacing: 20px;
+  letter-spacing: 5px;
+  line-height: 29px;
+  white-space: wrap;
+  /* opacity: 0.5; */
+  text-shadow: 5px 5px 3px #333;
+}
+
+p::first-letter {
+  font-size: 40px;
+}
+
+p::first-line {
+  font-size: 30px;
+}

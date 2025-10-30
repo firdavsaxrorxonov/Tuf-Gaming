@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+body {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100dvh;
+}
+
+
+.button {
+    padding: 10px 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+    color: black;
+    background: transparent;
+}
+
+.button:hover {
+    background: #000;
+    color: white;
+}
+
+.topshiriq-3 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#t-2,
+#t-3 {
+    display: none;
+}

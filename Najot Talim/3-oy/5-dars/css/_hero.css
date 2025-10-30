@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+.hero {
+  width: 100%;
+  min-height: 100dvh;
+  padding: 117px 133px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.hero .hero-content span {
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 27px;
+  color: rgb(223, 105, 81);
+}
+.hero .hero-content h1 {
+  font-family: "Volkhov", sans-serif;
+  font-weight: 700;
+  font-size: 75px;
+  line-height: 80px;
+  max-width: 50%;
+  margin-top: 21px;
+  color: rgb(24, 30, 75);
+}
+.hero .hero-content p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 27px;
+  color: rgb(94, 98, 130);
+  margin-top: 27px;
+  max-width: 33%;
+  margin-bottom: 29px;
+}
+.hero .hero-content .hero-btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-column-gap: 39px;
+     -moz-column-gap: 39px;
+          column-gap: 39px;
+}
+.hero .hero-content .hero-btns button {
+  padding: 17px 24px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  border: none;
+  border-radius: 2px;
+  background: rgb(241, 165, 1);
+  color: #fff;
+  font-family: sans-serif;
+  -webkit-box-shadow: 17px 15px 38px -23px rgba(241, 165, 1, 0.2);
+  box-shadow: 17px 15px 38px -23px rgba(241, 165, 1, 0.2);
+}
+.hero .hero-content .hero-btns .play-btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-column-gap: 18px;
+     -moz-column-gap: 18px;
+          column-gap: 18px;
+}
+.hero .hero-content .hero-btns .play {
+  width: 47px;
+  height: 47px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border-radius: 50%;
+  background: #DF6951;
+  -webkit-box-shadow: -1px 30px 62px 1px rgba(223, 105, 81, 0.2);
+  box-shadow: -1px 30px 62px 1px rgba(223, 105, 81, 0.2);
+}
+.hero .hero-content .hero-btns .btn-span {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 23px;
+  color: #686D77;
+  font-family: "Poppins", sans-serif;
+}
+.hero .hero-img img {
+  position: absolute;
+  left: 550px;
+  top: 126px;
+}
+
+.decor {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+}

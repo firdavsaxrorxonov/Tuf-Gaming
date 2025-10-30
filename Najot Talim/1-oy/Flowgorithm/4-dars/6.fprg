@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="axror"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-07-30 03:54:30 "/>
+        <attribute name="created" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzo0NToxOCAiOzIyODA="/>
+        <attribute name="edited" value="YXhyb3I7R0FURVdBWTsyMDI0LTA3LTMwOyIwMzo1NDozMCAiOzE7MjM4Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, sum, yigindi, son" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="son" expression="0"/>
+            <assign variable="yigindi" expression="0"/>
+            <while expression="son &lt; n">
+                <if expression="son % 3 == 0">
+                    <then>
+                        <assign variable="son" expression="son + 1"/>
+                        <output expression="son" newline="True"/>
+                        <assign variable="yigindi" expression="yigindi + son"/>
+                    </then>
+                    <else/>
+                </if>
+            </while>
+            <output expression="yigindi" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

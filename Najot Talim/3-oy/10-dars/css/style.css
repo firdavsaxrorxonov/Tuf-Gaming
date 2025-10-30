@@ -1,0 +1,17 @@
+h1 {
+    position: relative;
+}
+
+h1::before {
+    content: "1";
+    position: absolute;
+    color: red;
+}
+
+h1::after {
+    content: "2";
+    position: absolute;
+    color: blue;
+    font-size: 10px;
+    left: 20px;
+}
